@@ -1,0 +1,35 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema#",
+    "type": "object",
+    "properties": {
+        "name": {
+            "type": "string",
+            "description": "The name of the shellforge tool"
+        },
+        "version": {
+            "type": "string",
+            "description": "The version of the shellforge tool"
+        },
+        "file": {
+            "type": "string",
+            "description": "The file name of the shellforge tool"
+        },
+        "git": {
+            "type": "string",
+            "description": "The git repository of the shellforge tool"
+        },
+        "description": {
+            "type": "string",
+            "description": "The description of the shellforge tool"
+        },
+        "dependencies": {
+            "type": "object",
+            "description": "The dependencies that the command required"
+        },
+        "pip": {
+            "type": "object",
+            "description": "The pip requirements file"
+        }
+    },
+    "required": ["name", "version", "file", "git"]
+}

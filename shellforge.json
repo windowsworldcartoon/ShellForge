@@ -1,0 +1,7 @@
+{
+    "name": "ShellForge",
+    "version": "1.0.0",
+    "description": "ShellForge CLI Tool",
+    "file": "shellforge.py",
+    "git": "https://github.com/yourusername/shellforge"
+}
